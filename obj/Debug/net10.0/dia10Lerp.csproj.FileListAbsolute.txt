@@ -1,0 +1,14 @@
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\bin\Debug\net10.0\dia10Lerp.exe
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\bin\Debug\net10.0\dia10Lerp.deps.json
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\bin\Debug\net10.0\dia10Lerp.runtimeconfig.json
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\bin\Debug\net10.0\dia10Lerp.dll
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\bin\Debug\net10.0\dia10Lerp.pdb
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.GeneratedMSBuildEditorConfig.editorconfig
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.AssemblyInfoInputs.cache
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.AssemblyInfo.cs
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.csproj.CoreCompileInputs.cache
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.dll
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\refint\dia10Lerp.dll
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.pdb
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\dia10Lerp.genruntimeconfig.cache
+D:\BOOTCAMPS\Bootcamp1\Día10\dia10Lerp\obj\Debug\net10.0\ref\dia10Lerp.dll
